@@ -1,1 +1,5 @@
-More content soon....
+The goal is to convert the bbPress meta based data into new custom database tables with the SQL queries for the most part, and that should make the conversion process significantly faster. There are some cases where SQL queries need to be paired with the PHP for recursion purposes (better than relying on MySQL functions and procedures that might not work on every server due to permissions).
+
+Most data can be regenerated from the posts table, with few things needing values from the meta table because they are stored specifically because there was no other way to store them. That means that conversion will ignore most of the bbPress metadata and the conversion queries will be very fast compared to repair procedures in bbPress.
+
+Some of the queries are dependent on the bbPress 2.6 (in RC status right now). So, before the conversion is possible, bbPress has to be upgraded to 2.6 and the upgrade process and repair made. The main reason for this is the change in the way subscriptions and favourites are stored in the database.
