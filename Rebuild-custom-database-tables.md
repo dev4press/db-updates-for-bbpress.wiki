@@ -8,3 +8,6 @@ The first step in the migration to custom database tables is to make sure the ta
 
 ## Engagements
 * Run the `generate/inserts/wp_bbp_engaged_topics.sql` query.
+
+## Replies
+* Run the `generate/updates/wp_bbp_replies.sql` query.
