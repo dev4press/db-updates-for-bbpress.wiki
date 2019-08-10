@@ -11,3 +11,6 @@ The first step in the migration to custom database tables is to make sure the ta
 
 ## Replies
 * Run the `generate/updates/wp_bbp_replies.sql` query.
+
+## Topics
+* Run the `generate/updates/wp_bbp_topics.sql` query.
