@@ -5,6 +5,7 @@ The first step in the migration to custom database tables is to make sure the ta
 * Run the `generate/inserts/wp_bbp_forums.sql` query.
 * Run the `generate/inserts/wp_bbp_topics.sql` query.
 * Run the `generate/inserts/wp_bbp_replies.sql` query.
+* Run the `generate/inserts/wp_bbp_users.sql` query.
 
 ## Engagements, Favorites and Subscriptions
 * Run the `generate/inserts/wp_bbp_engaged_topics.sql` query.
