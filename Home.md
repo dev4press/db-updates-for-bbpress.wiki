@@ -1,1 +1,1 @@
-Welcome to the db-updates-for-bbpress wiki!
+[[Content Posts Statuses|Content-Posts-Statuses]]
